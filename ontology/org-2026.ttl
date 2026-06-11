@@ -225,7 +225,7 @@
             :reportedHeadcount 9 ;
             :year 2026 .
 
-:AICoEHQ rdf:type owl:NamedIndividual , :Center ;
+:AICoEHQ rdf:type owl:NamedIndividual , :Headquarters ;
          rdfs:label "AI_CoE본부"@ko ;
          :displayName "AI_CoE본부" ;
          :subUnitOf :PineTree ;

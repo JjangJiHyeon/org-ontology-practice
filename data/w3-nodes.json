@@ -1,65 +1,11 @@
 [
   {
-    "id": "KimDoGeun",
-    "labels": [
-      "Person"
-    ],
-    "properties": {
-      "label": "김도근"
-    }
-  },
-  {
-    "id": "SeniorManagingDirector",
-    "labels": [
-      "Position"
-    ],
-    "properties": {
-      "label": "전무"
-    }
-  },
-  {
-    "id": "KimEunChul",
-    "labels": [
-      "Person"
-    ],
-    "properties": {
-      "label": "김은철"
-    }
-  },
-  {
     "id": "SeoSangWoo",
     "labels": [
       "Person"
     ],
     "properties": {
       "label": "서상우"
-    }
-  },
-  {
-    "id": "ShinGyeongJun",
-    "labels": [
-      "Person"
-    ],
-    "properties": {
-      "label": "신경준"
-    }
-  },
-  {
-    "id": "JuYoHan",
-    "labels": [
-      "Person"
-    ],
-    "properties": {
-      "label": "주요한"
-    }
-  },
-  {
-    "id": "ChoiYongWoo",
-    "labels": [
-      "Person"
-    ],
-    "properties": {
-      "label": "최용우"
     }
   },
   {
@@ -74,144 +20,21 @@
     }
   },
   {
-    "id": "KwonSangWoo",
+    "id": "ShinGyeongJun",
     "labels": [
       "Person"
     ],
     "properties": {
-      "label": "권상우"
+      "label": "신경준"
     }
   },
   {
-    "id": "OntologyHQ",
-    "labels": [
-      "OrganizationUnit",
-      "Headquarters"
-    ],
-    "properties": {
-      "label": "온톨로지본부",
-      "reportedHeadcount": 9
-    }
-  },
-  {
-    "id": "YooJiHyeon",
+    "id": "LeeJungSook",
     "labels": [
       "Person"
     ],
     "properties": {
-      "label": "유지현"
-    }
-  },
-  {
-    "id": "ChoiHeeBok",
-    "labels": [
-      "Person"
-    ],
-    "properties": {
-      "label": "최희복"
-    }
-  },
-  {
-    "id": "TeamLeader",
-    "labels": [
-      "Position"
-    ],
-    "properties": {
-      "label": "팀장"
-    }
-  },
-  {
-    "id": "AILab",
-    "labels": [
-      "OrganizationUnit",
-      "Lab"
-    ],
-    "properties": {
-      "label": "AI_Lab",
-      "reportedHeadcount": 3
-    }
-  },
-  {
-    "id": "EomGiYeon",
-    "labels": [
-      "Person"
-    ],
-    "properties": {
-      "label": "엄기연"
-    }
-  },
-  {
-    "id": "JoDongHyeok",
-    "labels": [
-      "Person"
-    ],
-    "properties": {
-      "label": "조동혁"
-    }
-  },
-  {
-    "id": "JangCheolYeong",
-    "labels": [
-      "Person"
-    ],
-    "properties": {
-      "label": "장철영"
-    }
-  },
-  {
-    "id": "LeeSeungHyun",
-    "labels": [
-      "Person"
-    ],
-    "properties": {
-      "label": "이승현"
-    }
-  },
-  {
-    "id": "CEO",
-    "labels": [
-      "Position"
-    ],
-    "properties": {
-      "label": "대표"
-    }
-  },
-  {
-    "id": "AX1HQ",
-    "labels": [
-      "OrganizationUnit",
-      "Headquarters"
-    ],
-    "properties": {
-      "label": "AX1본부",
-      "reportedHeadcount": 10
-    }
-  },
-  {
-    "id": "KimHyeokJu",
-    "labels": [
-      "Person"
-    ],
-    "properties": {
-      "label": "김혁주"
-    }
-  },
-  {
-    "id": "ChoInWoo",
-    "labels": [
-      "Person"
-    ],
-    "properties": {
-      "label": "조인우"
-    }
-  },
-  {
-    "id": "LeeSeungDong",
-    "labels": [
-      "Person"
-    ],
-    "properties": {
-      "label": "이승동"
+      "label": "이정숙"
     }
   },
   {
@@ -233,110 +56,50 @@
     }
   },
   {
-    "id": "AICoEHQ",
-    "labels": [
-      "OrganizationUnit",
-      "Center"
-    ],
-    "properties": {
-      "label": "AI_CoE본부",
-      "reportedHeadcount": 9
-    }
-  },
-  {
-    "id": "AICoE",
-    "labels": [
-      "OrganizationUnit",
-      "Center"
-    ],
-    "properties": {
-      "label": "AI_CoE",
-      "reportedHeadcount": 5
-    }
-  },
-  {
-    "id": "HongWonGyeong",
-    "labels": [
-      "Person"
-    ],
-    "properties": {
-      "label": "홍원경"
-    }
-  },
-  {
-    "id": "LeeHanNa",
-    "labels": [
-      "Person"
-    ],
-    "properties": {
-      "label": "이한나"
-    }
-  },
-  {
-    "id": "KimSuJi",
-    "labels": [
-      "Person"
-    ],
-    "properties": {
-      "label": "김수지"
-    }
-  },
-  {
-    "id": "ManagingDirector",
-    "labels": [
-      "Position"
-    ],
-    "properties": {
-      "label": "상무"
-    }
-  },
-  {
-    "id": "StrategyHQ",
-    "labels": [
-      "OrganizationUnit",
-      "Headquarters"
-    ],
-    "properties": {
-      "label": "전략본부",
-      "reportedHeadcount": 1
-    }
-  },
-  {
-    "id": "ManagementSupportHQ",
-    "labels": [
-      "OrganizationUnit",
-      "Headquarters"
-    ],
-    "properties": {
-      "label": "경영지원본부",
-      "reportedHeadcount": 1
-    }
-  },
-  {
-    "id": "EomDaeYeop",
-    "labels": [
-      "Person"
-    ],
-    "properties": {
-      "label": "엄대엽"
-    }
-  },
-  {
-    "id": "OhYeongHo",
-    "labels": [
-      "Person"
-    ],
-    "properties": {
-      "label": "오영호"
-    }
-  },
-  {
     "id": "KimGyuHyeong",
     "labels": [
       "Person"
     ],
     "properties": {
       "label": "김규형"
+    }
+  },
+  {
+    "id": "GuSeongJu",
+    "labels": [
+      "Person"
+    ],
+    "properties": {
+      "label": "구성주"
+    }
+  },
+  {
+    "id": "ChoInWoo",
+    "labels": [
+      "Person"
+    ],
+    "properties": {
+      "label": "조인우"
+    }
+  },
+  {
+    "id": "JeongJiWon",
+    "labels": [
+      "Person"
+    ],
+    "properties": {
+      "label": "정지원"
+    }
+  },
+  {
+    "id": "AX1HQ",
+    "labels": [
+      "OrganizationUnit",
+      "Headquarters"
+    ],
+    "properties": {
+      "label": "AX1본부",
+      "reportedHeadcount": 10
     }
   },
   {
@@ -351,12 +114,308 @@
     }
   },
   {
+    "id": "CEO",
+    "labels": [
+      "Position"
+    ],
+    "properties": {
+      "label": "대표"
+    }
+  },
+  {
+    "id": "ParkIlGyu",
+    "labels": [
+      "Person"
+    ],
+    "properties": {
+      "label": "박일규"
+    }
+  },
+  {
+    "id": "ManagingDirector",
+    "labels": [
+      "Position"
+    ],
+    "properties": {
+      "label": "상무"
+    }
+  },
+  {
+    "id": "KimDoGeun",
+    "labels": [
+      "Person"
+    ],
+    "properties": {
+      "label": "김도근"
+    }
+  },
+  {
+    "id": "KimEunChul",
+    "labels": [
+      "Person"
+    ],
+    "properties": {
+      "label": "김은철"
+    }
+  },
+  {
+    "id": "KimSuJi",
+    "labels": [
+      "Person"
+    ],
+    "properties": {
+      "label": "김수지"
+    }
+  },
+  {
+    "id": "LeeHanNa",
+    "labels": [
+      "Person"
+    ],
+    "properties": {
+      "label": "이한나"
+    }
+  },
+  {
+    "id": "KwonSangWoo",
+    "labels": [
+      "Person"
+    ],
+    "properties": {
+      "label": "권상우"
+    }
+  },
+  {
+    "id": "JoDongHyeok",
+    "labels": [
+      "Person"
+    ],
+    "properties": {
+      "label": "조동혁"
+    }
+  },
+  {
+    "id": "EomDaeYeop",
+    "labels": [
+      "Person"
+    ],
+    "properties": {
+      "label": "엄대엽"
+    }
+  },
+  {
+    "id": "StrategyHQ",
+    "labels": [
+      "OrganizationUnit",
+      "Headquarters"
+    ],
+    "properties": {
+      "label": "전략본부",
+      "reportedHeadcount": 1
+    }
+  },
+  {
+    "id": "JangHyeonSang",
+    "labels": [
+      "Person"
+    ],
+    "properties": {
+      "label": "장현상"
+    }
+  },
+  {
+    "id": "HanJungHoon",
+    "labels": [
+      "Person"
+    ],
+    "properties": {
+      "label": "한정훈"
+    }
+  },
+  {
+    "id": "YoonEunBi",
+    "labels": [
+      "Person"
+    ],
+    "properties": {
+      "label": "윤은비"
+    }
+  },
+  {
+    "id": "EomGiYeon",
+    "labels": [
+      "Person"
+    ],
+    "properties": {
+      "label": "엄기연"
+    }
+  },
+  {
+    "id": "OhYeongHo",
+    "labels": [
+      "Person"
+    ],
+    "properties": {
+      "label": "오영호"
+    }
+  },
+  {
+    "id": "YoonLeeHyeon",
+    "labels": [
+      "Person"
+    ],
+    "properties": {
+      "label": "윤이현"
+    }
+  },
+  {
+    "id": "LeeSeungHyun",
+    "labels": [
+      "Person"
+    ],
+    "properties": {
+      "label": "이승현"
+    }
+  },
+  {
+    "id": "ChoiHeeBok",
+    "labels": [
+      "Person"
+    ],
+    "properties": {
+      "label": "최희복"
+    }
+  },
+  {
+    "id": "AICoEHQ",
+    "labels": [
+      "OrganizationUnit",
+      "Headquarters"
+    ],
+    "properties": {
+      "label": "AI_CoE본부",
+      "reportedHeadcount": 9
+    }
+  },
+  {
+    "id": "JeonYuBin",
+    "labels": [
+      "Person"
+    ],
+    "properties": {
+      "label": "전유빈"
+    }
+  },
+  {
+    "id": "SeniorManagingDirector",
+    "labels": [
+      "Position"
+    ],
+    "properties": {
+      "label": "전무"
+    }
+  },
+  {
+    "id": "SongJeongHyeon",
+    "labels": [
+      "Person"
+    ],
+    "properties": {
+      "label": "송정현"
+    }
+  },
+  {
+    "id": "HanJeongHo",
+    "labels": [
+      "Person"
+    ],
+    "properties": {
+      "label": "한정호"
+    }
+  },
+  {
+    "id": "AICoE",
+    "labels": [
+      "OrganizationUnit",
+      "Center"
+    ],
+    "properties": {
+      "label": "AI_CoE",
+      "reportedHeadcount": 5
+    }
+  },
+  {
+    "id": "Member",
+    "labels": [
+      "Position"
+    ],
+    "properties": {
+      "label": "구성원"
+    }
+  },
+  {
+    "id": "ChaSangMin",
+    "labels": [
+      "Person"
+    ],
+    "properties": {
+      "label": "차상민"
+    }
+  },
+  {
+    "id": "JuYoHan",
+    "labels": [
+      "Person"
+    ],
+    "properties": {
+      "label": "주요한"
+    }
+  },
+  {
     "id": "JeonSeongDae",
     "labels": [
       "Person"
     ],
     "properties": {
       "label": "전성대"
+    }
+  },
+  {
+    "id": "OntologyHQ",
+    "labels": [
+      "OrganizationUnit",
+      "Headquarters"
+    ],
+    "properties": {
+      "label": "온톨로지본부",
+      "reportedHeadcount": 9
+    }
+  },
+  {
+    "id": "LeeSooYong",
+    "labels": [
+      "Person"
+    ],
+    "properties": {
+      "label": "이수용"
+    }
+  },
+  {
+    "id": "LeeSeungDong",
+    "labels": [
+      "Person"
+    ],
+    "properties": {
+      "label": "이승동"
+    }
+  },
+  {
+    "id": "HongWonGyeong",
+    "labels": [
+      "Person"
+    ],
+    "properties": {
+      "label": "홍원경"
     }
   },
   {
@@ -371,39 +430,32 @@
     }
   },
   {
-    "id": "GuSeongJu",
+    "id": "KimHyeokJu",
     "labels": [
       "Person"
     ],
     "properties": {
-      "label": "구성주"
+      "label": "김혁주"
     }
   },
   {
-    "id": "YoonLeeHyeon",
+    "id": "AILab",
     "labels": [
-      "Person"
+      "OrganizationUnit",
+      "Lab"
     ],
     "properties": {
-      "label": "윤이현"
+      "label": "AI_Lab",
+      "reportedHeadcount": 3
     }
   },
   {
-    "id": "LeeSooYong",
+    "id": "JangCheolYeong",
     "labels": [
       "Person"
     ],
     "properties": {
-      "label": "이수용"
-    }
-  },
-  {
-    "id": "HanJungHoon",
-    "labels": [
-      "Person"
-    ],
-    "properties": {
-      "label": "한정훈"
+      "label": "장철영"
     }
   },
   {
@@ -416,12 +468,41 @@
     }
   },
   {
-    "id": "ChaSangMin",
+    "id": "TeamLeader",
+    "labels": [
+      "Position"
+    ],
+    "properties": {
+      "label": "팀장"
+    }
+  },
+  {
+    "id": "ManagementSupportHQ",
+    "labels": [
+      "OrganizationUnit",
+      "Headquarters"
+    ],
+    "properties": {
+      "label": "경영지원본부",
+      "reportedHeadcount": 1
+    }
+  },
+  {
+    "id": "YooJiHyeon",
     "labels": [
       "Person"
     ],
     "properties": {
-      "label": "차상민"
+      "label": "유지현"
+    }
+  },
+  {
+    "id": "ChoiYongWoo",
+    "labels": [
+      "Person"
+    ],
+    "properties": {
+      "label": "최용우"
     }
   },
   {
@@ -434,93 +515,12 @@
     }
   },
   {
-    "id": "HanJeongHo",
-    "labels": [
-      "Person"
-    ],
-    "properties": {
-      "label": "한정호"
-    }
-  },
-  {
-    "id": "ParkIlGyu",
-    "labels": [
-      "Person"
-    ],
-    "properties": {
-      "label": "박일규"
-    }
-  },
-  {
-    "id": "SongJeongHyeon",
-    "labels": [
-      "Person"
-    ],
-    "properties": {
-      "label": "송정현"
-    }
-  },
-  {
-    "id": "JangHyeonSang",
-    "labels": [
-      "Person"
-    ],
-    "properties": {
-      "label": "장현상"
-    }
-  },
-  {
     "id": "YooDongGyun",
     "labels": [
       "Person"
     ],
     "properties": {
       "label": "유동균"
-    }
-  },
-  {
-    "id": "JeongJiWon",
-    "labels": [
-      "Person"
-    ],
-    "properties": {
-      "label": "정지원"
-    }
-  },
-  {
-    "id": "LeeJungSook",
-    "labels": [
-      "Person"
-    ],
-    "properties": {
-      "label": "이정숙"
-    }
-  },
-  {
-    "id": "Member",
-    "labels": [
-      "Position"
-    ],
-    "properties": {
-      "label": "구성원"
-    }
-  },
-  {
-    "id": "JeonYuBin",
-    "labels": [
-      "Person"
-    ],
-    "properties": {
-      "label": "전유빈"
-    }
-  },
-  {
-    "id": "YoonEunBi",
-    "labels": [
-      "Person"
-    ],
-    "properties": {
-      "label": "윤은비"
     }
   }
 ]

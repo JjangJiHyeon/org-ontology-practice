@@ -1,6 +1,6 @@
 // Seed nodes
 MERGE (n:OrganizationUnit:Center {id: "AICoE"}) SET n += {label: "AI_CoE", reportedHeadcount: 5};
-MERGE (n:OrganizationUnit:Center {id: "AICoEHQ"}) SET n += {label: "AI_CoE본부", reportedHeadcount: 9};
+MERGE (n:OrganizationUnit:Headquarters {id: "AICoEHQ"}) SET n += {label: "AI_CoE본부", reportedHeadcount: 9};
 MERGE (n:OrganizationUnit:Lab {id: "AILab"}) SET n += {label: "AI_Lab", reportedHeadcount: 3};
 MERGE (n:OrganizationUnit:Headquarters {id: "AX1HQ"}) SET n += {label: "AX1본부", reportedHeadcount: 10};
 MERGE (n:OrganizationUnit:Headquarters {id: "AX2HQ"}) SET n += {label: "AX2본부", reportedHeadcount: 9};

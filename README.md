@@ -110,12 +110,18 @@ pip install -r requirements.txt
    ```
    *`.env` 파일에 Neo4j 접속 자격 증명이 설정되어 있을 때, 데이터를 원격/로컬 DB에 업로드하고 직접 Cypher 쿼리를 실행하여 결과 검증합니다.*
 
-6. **Turtle 원본 $\rightarrow$ RDF/XML(OWL) 변환**
+6. **W3.5 원본 조직도 정합성 자동 검증 (신규)**
+   ```powershell
+   python scripts/audit_org_against_source.py
+   ```
+   *수동 작성한 원본 조직도 정답표(SOT) 파일과 TTL 및 LPG 산출물의 정합성을 자동 검증하고 오타를 스캔합니다.*
+
+7. **Turtle 원본 $\rightarrow$ RDF/XML(OWL) 변환**
    ```powershell
    python scripts/convert_ontology.py
    ```
 
-7. **단위 테스트 전체 가동 (W1/W2/W3)**
+8. **단위 테스트 전체 가동 (W1/W2/W3/W3.5)**
    ```powershell
    python -m unittest discover tests
    ```
@@ -174,10 +180,18 @@ W3 결과물에 대해 다음 9가지 동결 기준을 모두 만족해야 합�
 - [x] **`docs/w3-neo4j-cypher.md` 작성 완료**
 - [x] **`scripts/run_w3_neo4j.py` (선택적 실시간 검증 가이드 추가)**
 
+### W3.5 정합성 검증 Freeze 기준
+W3.5 결과물에 대해 다음 5가지 동결 기준을 모두 만족해야 합니다.
+- [x] **`python scripts/audit_org_against_source.py` PASS** (정답표 전수 감사 통과)
+- [x] **`python -m unittest discover tests` PASS** (단위 테스트 23개 전체 통과)
+- [x] **`harness/org-source-of-truth.json` 수동 작성 완료**
+- [x] **`docs/org-source-audit.md` 기술 문서 작성 완료**
+- [x] **기존 W1/W2/W3 검증 스크립트 PASS 유지**
+
 ---
 
 ## 6. 향후 로드맵 (W3 ~ W5)
 
-- **W3 Neo4j/Cypher (완료)**: 온톨로지의 노드와 관계를 Labeled Property Graph(LPG) 모델로 변환하여 Cypher를 활용한 고성능 다이어그램 쿼리 및 계층 구조 경로 탐색을 실습했습니다.
+- **W3 Neo4j/Cypher 및 W3.5 정합성 검증 (완료)**: 온톨로지를 LPG로 매핑하여 Cypher 가변 길이 쿼리를 실습하고, 원본 조직도와의 정합성 검증 하네스를 자동화 완료했습니다.
 - **W4 GraphRAG**: 온톨로지 구조 기반의 그래프 데이터를 LLM에 컨텍스트로 결합하여 도메인 특화 RAG를 구현합니다.
 - **W5 PoC**: 최종 인사 데이터 및 계층 지식을 웹 시각화 형태로 연동하는 PoC 서비스를 배포합니다.

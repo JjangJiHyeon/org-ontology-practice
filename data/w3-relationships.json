@@ -1,0 +1,1290 @@
+[
+  {
+    "from": "AICoE",
+    "type": "HAS_MEMBER",
+    "to": "ChoInWoo",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "AICoE",
+    "type": "HAS_MEMBER",
+    "to": "JuYoHan",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "AICoE",
+    "type": "HAS_MEMBER",
+    "to": "LeeHanNa",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "AICoE",
+    "type": "HAS_MEMBER",
+    "to": "LeeSeungHyun",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "AICoE",
+    "type": "HAS_MEMBER",
+    "to": "YooJiHyeon",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "AICoE",
+    "type": "SUB_UNIT_OF",
+    "to": "AICoEHQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "AICoE",
+    "type": "SUB_UNIT_OF",
+    "to": "PineTree",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "AICoEHQ",
+    "type": "HAS_LEADER",
+    "to": "EomGiYeon",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "AICoEHQ",
+    "type": "HAS_MEMBER",
+    "to": "EomGiYeon",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "AICoEHQ",
+    "type": "HAS_SUB_UNIT",
+    "to": "AICoE",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "AICoEHQ",
+    "type": "HAS_SUB_UNIT",
+    "to": "AILab",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "AICoEHQ",
+    "type": "SUB_UNIT_OF",
+    "to": "PineTree",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "AILab",
+    "type": "HAS_MEMBER",
+    "to": "HanJeongHo",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "AILab",
+    "type": "HAS_MEMBER",
+    "to": "KimDoGeun",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "AILab",
+    "type": "HAS_MEMBER",
+    "to": "KwonSangWoo",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "AILab",
+    "type": "SUB_UNIT_OF",
+    "to": "AICoEHQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "AILab",
+    "type": "SUB_UNIT_OF",
+    "to": "PineTree",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "AX1HQ",
+    "type": "HAS_LEADER",
+    "to": "HanJungHoon",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "AX1HQ",
+    "type": "HAS_MEMBER",
+    "to": "GuSeongJu",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "AX1HQ",
+    "type": "HAS_MEMBER",
+    "to": "HanJungHoon",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "AX1HQ",
+    "type": "HAS_MEMBER",
+    "to": "JangCheolYeong",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "AX1HQ",
+    "type": "HAS_MEMBER",
+    "to": "JangHyeonSang",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "AX1HQ",
+    "type": "HAS_MEMBER",
+    "to": "JeonSeongDae",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "AX1HQ",
+    "type": "HAS_MEMBER",
+    "to": "JeongJiWon",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "AX1HQ",
+    "type": "HAS_MEMBER",
+    "to": "JeongYeongJin",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "AX1HQ",
+    "type": "HAS_MEMBER",
+    "to": "KimSuJi",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "AX1HQ",
+    "type": "HAS_MEMBER",
+    "to": "SeoSangWoo",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "AX1HQ",
+    "type": "HAS_MEMBER",
+    "to": "YoonLeeHyeon",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "AX1HQ",
+    "type": "SUB_UNIT_OF",
+    "to": "PineTree",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "AX2HQ",
+    "type": "HAS_LEADER",
+    "to": "LeeSooYong",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "AX2HQ",
+    "type": "HAS_MEMBER",
+    "to": "EomDaeYeop",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "AX2HQ",
+    "type": "HAS_MEMBER",
+    "to": "JoDongHyeok",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "AX2HQ",
+    "type": "HAS_MEMBER",
+    "to": "LeeJuYeong",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "AX2HQ",
+    "type": "HAS_MEMBER",
+    "to": "LeeSeungDong",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "AX2HQ",
+    "type": "HAS_MEMBER",
+    "to": "LeeSooYong",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "AX2HQ",
+    "type": "HAS_MEMBER",
+    "to": "OhYeongHo",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "AX2HQ",
+    "type": "HAS_MEMBER",
+    "to": "ParkIlGyu",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "AX2HQ",
+    "type": "HAS_MEMBER",
+    "to": "ShinGyeongJun",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "AX2HQ",
+    "type": "HAS_MEMBER",
+    "to": "YoonEunBi",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "AX2HQ",
+    "type": "SUB_UNIT_OF",
+    "to": "PineTree",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "ChaSangMin",
+    "type": "HAS_POSITION",
+    "to": "ManagingDirector",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "ChaSangMin",
+    "type": "LEADS",
+    "to": "OntologyHQ",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "ChaSangMin",
+    "type": "MEMBER_OF",
+    "to": "OntologyHQ",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "ChoInWoo",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "ChoInWoo",
+    "type": "MEMBER_OF",
+    "to": "AICoE",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "ChoiHeeBok",
+    "type": "HAS_POSITION",
+    "to": "CEO",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "ChoiHeeBok",
+    "type": "LEADS",
+    "to": "PineTree",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "ChoiHeeBok",
+    "type": "MEMBER_OF",
+    "to": "PineTree",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "ChoiYongWoo",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "ChoiYongWoo",
+    "type": "MEMBER_OF",
+    "to": "OntologyHQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "EomDaeYeop",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "EomDaeYeop",
+    "type": "MEMBER_OF",
+    "to": "AX2HQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "EomGiYeon",
+    "type": "HAS_POSITION",
+    "to": "ManagingDirector",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "EomGiYeon",
+    "type": "LEADS",
+    "to": "AICoEHQ",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "EomGiYeon",
+    "type": "MEMBER_OF",
+    "to": "AICoEHQ",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "GuSeongJu",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "GuSeongJu",
+    "type": "MEMBER_OF",
+    "to": "AX1HQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "HanJeongHo",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "HanJeongHo",
+    "type": "MEMBER_OF",
+    "to": "AILab",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "HanJungHoon",
+    "type": "HAS_POSITION",
+    "to": "ManagingDirector",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "HanJungHoon",
+    "type": "LEADS",
+    "to": "AX1HQ",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "HanJungHoon",
+    "type": "MEMBER_OF",
+    "to": "AX1HQ",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "HongWonGyeong",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "HongWonGyeong",
+    "type": "MEMBER_OF",
+    "to": "OntologyHQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "JangCheolYeong",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "JangCheolYeong",
+    "type": "MEMBER_OF",
+    "to": "AX1HQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "JangHyeonSang",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "JangHyeonSang",
+    "type": "MEMBER_OF",
+    "to": "AX1HQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "JeonSeongDae",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "JeonSeongDae",
+    "type": "MEMBER_OF",
+    "to": "AX1HQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "JeonYuBin",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "JeonYuBin",
+    "type": "MEMBER_OF",
+    "to": "OntologyHQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "JeongJiWon",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "JeongJiWon",
+    "type": "MEMBER_OF",
+    "to": "AX1HQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "JeongYeongJin",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "JeongYeongJin",
+    "type": "MEMBER_OF",
+    "to": "AX1HQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "JoDongHyeok",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "JoDongHyeok",
+    "type": "MEMBER_OF",
+    "to": "AX2HQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "JuYoHan",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "JuYoHan",
+    "type": "MEMBER_OF",
+    "to": "AICoE",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "KimDoGeun",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "KimDoGeun",
+    "type": "MEMBER_OF",
+    "to": "AILab",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "KimEunChul",
+    "type": "HAS_POSITION",
+    "to": "SeniorManagingDirector",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "KimEunChul",
+    "type": "LEADS",
+    "to": "StrategyHQ",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "KimEunChul",
+    "type": "MEMBER_OF",
+    "to": "StrategyHQ",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "KimGyuHyeong",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "KimGyuHyeong",
+    "type": "MEMBER_OF",
+    "to": "OntologyHQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "KimHyeokJu",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "KimHyeokJu",
+    "type": "MEMBER_OF",
+    "to": "OntologyHQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "KimSuJi",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "KimSuJi",
+    "type": "MEMBER_OF",
+    "to": "AX1HQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "KwonSangWoo",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "KwonSangWoo",
+    "type": "MEMBER_OF",
+    "to": "AILab",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "LeeHanNa",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "LeeHanNa",
+    "type": "MEMBER_OF",
+    "to": "AICoE",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "LeeJaeSang",
+    "type": "HAS_POSITION",
+    "to": "ManagingDirector",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "LeeJaeSang",
+    "type": "LEADS",
+    "to": "SalesHQ",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "LeeJaeSang",
+    "type": "MEMBER_OF",
+    "to": "SalesHQ",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "LeeJuYeong",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "LeeJuYeong",
+    "type": "MEMBER_OF",
+    "to": "AX2HQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "LeeJungSook",
+    "type": "HAS_POSITION",
+    "to": "TeamLeader",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "LeeJungSook",
+    "type": "LEADS",
+    "to": "ManagementSupportHQ",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "LeeJungSook",
+    "type": "MEMBER_OF",
+    "to": "ManagementSupportHQ",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "LeeSeungDong",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "LeeSeungDong",
+    "type": "MEMBER_OF",
+    "to": "AX2HQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "LeeSeungHyun",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "LeeSeungHyun",
+    "type": "MEMBER_OF",
+    "to": "AICoE",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "LeeSooYong",
+    "type": "HAS_POSITION",
+    "to": "ManagingDirector",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "LeeSooYong",
+    "type": "LEADS",
+    "to": "AX2HQ",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "LeeSooYong",
+    "type": "MEMBER_OF",
+    "to": "AX2HQ",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "ManagementSupportHQ",
+    "type": "HAS_LEADER",
+    "to": "LeeJungSook",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "ManagementSupportHQ",
+    "type": "HAS_MEMBER",
+    "to": "LeeJungSook",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "ManagementSupportHQ",
+    "type": "SUB_UNIT_OF",
+    "to": "PineTree",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "OhYeongHo",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "OhYeongHo",
+    "type": "MEMBER_OF",
+    "to": "AX2HQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "OntologyHQ",
+    "type": "HAS_LEADER",
+    "to": "ChaSangMin",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "OntologyHQ",
+    "type": "HAS_MEMBER",
+    "to": "ChaSangMin",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "OntologyHQ",
+    "type": "HAS_MEMBER",
+    "to": "ChoiYongWoo",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "OntologyHQ",
+    "type": "HAS_MEMBER",
+    "to": "HongWonGyeong",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "OntologyHQ",
+    "type": "HAS_MEMBER",
+    "to": "JeonYuBin",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "OntologyHQ",
+    "type": "HAS_MEMBER",
+    "to": "KimGyuHyeong",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "OntologyHQ",
+    "type": "HAS_MEMBER",
+    "to": "KimHyeokJu",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "OntologyHQ",
+    "type": "HAS_MEMBER",
+    "to": "SongJeongHyeon",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "OntologyHQ",
+    "type": "HAS_MEMBER",
+    "to": "SongUiSeok",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "OntologyHQ",
+    "type": "HAS_MEMBER",
+    "to": "YooDongGyun",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "OntologyHQ",
+    "type": "SUB_UNIT_OF",
+    "to": "PineTree",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "ParkIlGyu",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "ParkIlGyu",
+    "type": "MEMBER_OF",
+    "to": "AX2HQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "PineTree",
+    "type": "HAS_LEADER",
+    "to": "ChoiHeeBok",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "PineTree",
+    "type": "HAS_MEMBER",
+    "to": "ChoiHeeBok",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "PineTree",
+    "type": "HAS_SUB_UNIT",
+    "to": "AICoE",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "PineTree",
+    "type": "HAS_SUB_UNIT",
+    "to": "AICoEHQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "PineTree",
+    "type": "HAS_SUB_UNIT",
+    "to": "AILab",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "PineTree",
+    "type": "HAS_SUB_UNIT",
+    "to": "AX1HQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "PineTree",
+    "type": "HAS_SUB_UNIT",
+    "to": "AX2HQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "PineTree",
+    "type": "HAS_SUB_UNIT",
+    "to": "ManagementSupportHQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "PineTree",
+    "type": "HAS_SUB_UNIT",
+    "to": "OntologyHQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "PineTree",
+    "type": "HAS_SUB_UNIT",
+    "to": "SalesHQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "PineTree",
+    "type": "HAS_SUB_UNIT",
+    "to": "StrategyHQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "SalesHQ",
+    "type": "HAS_LEADER",
+    "to": "LeeJaeSang",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "SalesHQ",
+    "type": "HAS_MEMBER",
+    "to": "LeeJaeSang",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "SalesHQ",
+    "type": "SUB_UNIT_OF",
+    "to": "PineTree",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "SeoSangWoo",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "SeoSangWoo",
+    "type": "MEMBER_OF",
+    "to": "AX1HQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "ShinGyeongJun",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "ShinGyeongJun",
+    "type": "MEMBER_OF",
+    "to": "AX2HQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "SongJeongHyeon",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "SongJeongHyeon",
+    "type": "MEMBER_OF",
+    "to": "OntologyHQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "SongUiSeok",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "SongUiSeok",
+    "type": "MEMBER_OF",
+    "to": "OntologyHQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "StrategyHQ",
+    "type": "HAS_LEADER",
+    "to": "KimEunChul",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "StrategyHQ",
+    "type": "HAS_MEMBER",
+    "to": "KimEunChul",
+    "properties": {
+      "inferred": true
+    }
+  },
+  {
+    "from": "StrategyHQ",
+    "type": "SUB_UNIT_OF",
+    "to": "PineTree",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "YooDongGyun",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "YooDongGyun",
+    "type": "MEMBER_OF",
+    "to": "OntologyHQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "YooJiHyeon",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "YooJiHyeon",
+    "type": "MEMBER_OF",
+    "to": "AICoE",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "YoonEunBi",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "YoonEunBi",
+    "type": "MEMBER_OF",
+    "to": "AX2HQ",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "YoonLeeHyeon",
+    "type": "HAS_POSITION",
+    "to": "Member",
+    "properties": {
+      "inferred": false
+    }
+  },
+  {
+    "from": "YoonLeeHyeon",
+    "type": "MEMBER_OF",
+    "to": "AX1HQ",
+    "properties": {
+      "inferred": false
+    }
+  }
+]

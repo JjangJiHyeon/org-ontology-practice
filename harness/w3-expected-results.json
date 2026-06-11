@@ -1,0 +1,99 @@
+{
+  "cqs": [
+    {
+      "cq_id": "CQ1",
+      "question": "유지현은 어느 조직에 속해 있는가?",
+      "expected": [
+        {
+          "person_id": "YooJiHyeon",
+          "person_label": "유지현",
+          "organization_id": "AICoE",
+          "organization_label": "AI_CoE"
+        }
+      ]
+    },
+    {
+      "cq_id": "CQ2",
+      "question": "온톨로지본부의 책임자는 누구인가?",
+      "expected": [
+        {
+          "organization_id": "OntologyHQ",
+          "organization_label": "온톨로지본부",
+          "person_id": "ChaSangMin",
+          "person_label": "차상민"
+        }
+      ]
+    },
+    {
+      "cq_id": "CQ3",
+      "question": "차상민은 어떤 조직을 이끄는가?",
+      "expected": [
+        {
+          "person_id": "ChaSangMin",
+          "person_label": "차상민",
+          "organization_id": "OntologyHQ",
+          "organization_label": "온톨로지본부"
+        }
+      ]
+    },
+    {
+      "cq_id": "CQ4",
+      "question": "상무 직급자는 누구인가?",
+      "expected": [
+        { "person_id": "LeeJaeSang", "person_label": "이재상", "position_id": "ManagingDirector", "position_label": "상무" },
+        { "person_id": "HanJungHoon", "person_label": "한정훈", "position_id": "ManagingDirector", "position_label": "상무" },
+        { "person_id": "LeeSooYong", "person_label": "이수용", "position_id": "ManagingDirector", "position_label": "상무" },
+        { "person_id": "ChaSangMin", "person_label": "차상민", "position_id": "ManagingDirector", "position_label": "상무" },
+        { "person_id": "EomGiYeon", "person_label": "엄기연", "position_id": "ManagingDirector", "position_label": "상무" }
+      ]
+    },
+    {
+      "cq_id": "CQ5",
+      "question": "AI CoE본부 산하에는 어떤 조직이 있는가?",
+      "expected": [
+        { "organization_id": "AICoE", "organization_label": "AI_CoE" },
+        { "organization_id": "AILab", "organization_label": "AI_Lab" }
+      ]
+    },
+    {
+      "cq_id": "CQ6",
+      "question": "AX1본부의 구성원은 누구인가?",
+      "expected": [
+        { "person_id": "HanJungHoon", "person_label": "한정훈" },
+        { "person_id": "JeongYeongJin", "person_label": "정영진" },
+        { "person_id": "JangCheolYeong", "person_label": "장철영" },
+        { "person_id": "JeongJiWon", "person_label": "정지원" },
+        { "person_id": "KimSuJi", "person_label": "김수지" },
+        { "person_id": "JeonSeongDae", "person_label": "전성대" },
+        { "person_id": "GuSeongJu", "person_label": "구성주" },
+        { "person_id": "SeoSangWoo", "person_label": "서상우" },
+        { "person_id": "YoonLeeHyeon", "person_label": "윤이현" },
+        { "person_id": "JangHyeonSang", "person_label": "장현상" }
+      ]
+    },
+    {
+      "cq_id": "CQ7",
+      "question": "조직별 표시 인원 수",
+      "expected": [
+        { "organization_id": "ManagementSupportHQ", "organization_label": "경영지원본부", "reportedHeadcount": 1 },
+        { "organization_id": "StrategyHQ", "organization_label": "전략본부", "reportedHeadcount": 1 },
+        { "organization_id": "SalesHQ", "organization_label": "영업본부", "reportedHeadcount": 1 },
+        { "organization_id": "AX1HQ", "organization_label": "AX1본부", "reportedHeadcount": 10 },
+        { "organization_id": "AX2HQ", "organization_label": "AX2본부", "reportedHeadcount": 9 },
+        { "organization_id": "OntologyHQ", "organization_label": "온톨로지본부", "reportedHeadcount": 9 },
+        { "organization_id": "AICoEHQ", "organization_label": "AI_CoE본부", "reportedHeadcount": 9 },
+        { "organization_id": "AICoE", "organization_label": "AI_CoE", "reportedHeadcount": 5 },
+        { "organization_id": "AILab", "organization_label": "AI_Lab", "reportedHeadcount": 3 },
+        { "organization_id": "PineTree", "organization_label": "파인트리", "reportedHeadcount": 41 }
+      ]
+    },
+    {
+      "cq_id": "CQ8",
+      "question": "유지현이 속한 조직의 상위 조직 경로",
+      "expected": [
+        { "organization_id": "AICoEHQ", "organization_label": "AI_CoE본부", "depth": 1 },
+        { "organization_id": "PineTree", "organization_label": "파인트리", "depth": 2 }
+      ]
+    }
+  ]
+}

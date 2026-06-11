@@ -1,0 +1,10 @@
+PREFIX : <http://example.org/pins#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?organization_id ?organization_label ?reportedHeadcount WHERE {
+  ?org_uri :reportedHeadcount ?reportedHeadcount_val .
+  ?org_uri rdfs:label ?organization_label .
+  BIND(STRAFTER(STR(?org_uri), "#") AS ?organization_id)
+  BIND(xsd:integer(?reportedHeadcount_val) AS ?reportedHeadcount)
+}

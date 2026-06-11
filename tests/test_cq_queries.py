@@ -59,7 +59,7 @@ class TestCQQueries(unittest.TestCase):
                       "hasMember relation (AX1HQ hasMember HanJungHoon) should be inferred after reasoning")
 
     def test_inferred_transitive_sub_unit(self):
-        """[추론 테스트] 전이적 속성(TransitiveProperty) 추론에 의해 AI_CoE가 파인트리의 하위 조직으로 도출되는지 검증"""
+        """[추론 테스트] 전이적 속성(TransitiveProperty) 추론에 의해 AI_CoE가파인트리의 하위 조직으로 도출되는지 검증"""
         ai_coe = self.PINS.AICoE
         sub_unit_of = self.PINS.subUnitOf
         pine_tree = self.PINS.PineTree

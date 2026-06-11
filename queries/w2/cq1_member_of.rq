@@ -1,0 +1,11 @@
+PREFIX : <http://example.org/pins#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?person_id ?person_label ?organization_id ?organization_label WHERE {
+  ?person_uri rdfs:label "유지현"@ko .
+  ?person_uri :memberOf ?org_uri .
+  ?org_uri rdfs:label ?organization_label .
+  BIND(STRAFTER(STR(?person_uri), "#") AS ?person_id)
+  BIND(STRAFTER(STR(?org_uri), "#") AS ?organization_id)
+  BIND("유지현" AS ?person_label)
+}

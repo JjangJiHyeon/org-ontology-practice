@@ -1,0 +1,494 @@
+@prefix : <http://example.org/pins#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://example.org/pins> .
+
+<http://example.org/pins> rdf:type owl:Ontology ;
+                          rdfs:label "PineTree 2026 Organization Ontology"@en ;
+                          rdfs:comment "Ontology representing the 2026 organizational structure of PineTree company, used for W1 practice."@en .
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://example.org/pins#Person
+:Person rdf:type owl:Class ;
+        rdfs:label "Person"@en , "인물"@ko .
+
+
+###  http://example.org/pins#OrganizationUnit
+:OrganizationUnit rdf:type owl:Class ;
+                  rdfs:label "Organization Unit"@en , "조직 단위"@ko .
+
+
+###  http://example.org/pins#Company
+:Company rdf:type owl:Class ;
+         rdfs:subClassOf :OrganizationUnit ;
+         rdfs:label "Company"@en , "회사"@ko .
+
+
+###  http://example.org/pins#Headquarters
+:Headquarters rdf:type owl:Class ;
+              rdfs:subClassOf :OrganizationUnit ;
+              rdfs:label "Headquarters"@en , "본부"@ko .
+
+
+###  http://example.org/pins#Division
+:Division rdf:type owl:Class ;
+          rdfs:subClassOf :OrganizationUnit ;
+          rdfs:label "Division"@en , "부서"@ko .
+
+
+###  http://example.org/pins#Center
+:Center rdf:type owl:Class ;
+        rdfs:subClassOf :OrganizationUnit ;
+        rdfs:label "Center"@en , "센터"@ko .
+
+
+###  http://example.org/pins#Lab
+:Lab rdf:type owl:Class ;
+     rdfs:subClassOf :OrganizationUnit ;
+     rdfs:label "Lab"@en , "연구소"@ko .
+
+
+###  http://example.org/pins#Position
+:Position rdf:type owl:Class ;
+          rdfs:label "Position"@en , "직급"@ko .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://example.org/pins#hasLeader
+:hasLeader rdf:type owl:ObjectProperty ;
+           rdfs:subPropertyOf :hasMember ;
+           owl:inverseOf :leads ;
+           rdfs:domain :OrganizationUnit ;
+           rdfs:range :Person ;
+           rdfs:label "has leader"@en , "부서장을 가짐"@ko .
+
+
+###  http://example.org/pins#leads
+:leads rdf:type owl:ObjectProperty ;
+       owl:inverseOf :hasLeader ;
+       rdfs:domain :Person ;
+       rdfs:range :OrganizationUnit ;
+       rdfs:label "leads"@en , "조직을 이끎"@ko .
+
+
+###  http://example.org/pins#hasMember
+:hasMember rdf:type owl:ObjectProperty ;
+           owl:inverseOf :memberOf ;
+           rdfs:domain :OrganizationUnit ;
+           rdfs:range :Person ;
+           rdfs:label "has member"@en , "구성원을 가짐"@ko .
+
+
+###  http://example.org/pins#memberOf
+:memberOf rdf:type owl:ObjectProperty ;
+          owl:inverseOf :hasMember ;
+          rdfs:domain :Person ;
+          rdfs:range :OrganizationUnit ;
+          rdfs:label "member of"@en , "조직의 구성원임"@ko .
+
+
+###  http://example.org/pins#hasSubUnit
+:hasSubUnit rdf:type owl:ObjectProperty , owl:TransitiveProperty ;
+            owl:inverseOf :subUnitOf ;
+            rdfs:domain :OrganizationUnit ;
+            rdfs:range :OrganizationUnit ;
+            rdfs:label "has sub-unit"@en , "하위 조직을 가짐"@ko .
+
+
+###  http://example.org/pins#subUnitOf
+:subUnitOf rdf:type owl:ObjectProperty , owl:TransitiveProperty ;
+           owl:inverseOf :hasSubUnit ;
+           rdfs:domain :OrganizationUnit ;
+           rdfs:range :OrganizationUnit ;
+           rdfs:label "sub-unit of"@en , "상위 조직에 속함"@ko .
+
+
+###  http://example.org/pins#hasPosition
+:hasPosition rdf:type owl:ObjectProperty ;
+             rdfs:domain :Person ;
+             rdfs:range :Position ;
+             rdfs:label "has position"@en , "직급을 가짐"@ko .
+
+
+#################################################################
+#    Data Properties
+#################################################################
+
+###  http://example.org/pins#displayName
+:displayName rdf:type owl:DatatypeProperty ;
+             rdfs:range xsd:string ;
+             rdfs:label "display name"@en , "표시 이름"@ko .
+
+
+###  http://example.org/pins#reportedHeadcount
+:reportedHeadcount rdf:type owl:DatatypeProperty ;
+                   rdfs:domain :OrganizationUnit ;
+                   rdfs:range xsd:integer ;
+                   rdfs:label "reported headcount"@en , "공식 보고 인원수"@ko .
+
+
+###  http://example.org/pins#year
+:year rdf:type owl:DatatypeProperty ;
+      rdfs:range xsd:integer ;
+      rdfs:label "year"@en , "연도"@ko .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  Positions
+:CEO rdf:type owl:NamedIndividual , :Position ;
+     rdfs:label "대표"@ko ;
+     :displayName "대표" .
+
+:SeniorManagingDirector rdf:type owl:NamedIndividual , :Position ;
+                        rdfs:label "전무"@ko ;
+                        :displayName "전무" .
+
+:ManagingDirector rdf:type owl:NamedIndividual , :Position ;
+                  rdfs:label "상무"@ko ;
+                  :displayName "상무" .
+
+:TeamLeader rdf:type owl:NamedIndividual , :Position ;
+            rdfs:label "팀장"@ko ;
+            :displayName "팀장" .
+
+:Member rdf:type owl:NamedIndividual , :Position ;
+        rdfs:label "구성원"@ko ;
+        :displayName "구성원" .
+
+
+###  Organization Units
+:PineTree rdf:type owl:NamedIndividual , :Company ;
+          rdfs:label "파인트리"@ko ;
+          :displayName "파인트리" ;
+          :hasSubUnit :ManagementSupportHQ , :StrategyHQ , :SalesHQ , :AX1HQ , :AX2HQ , :OntologyHQ , :AICoEHQ ;
+          :hasLeader :ChoiHeeBok ;
+          :reportedHeadcount 41 ;
+          :year 2026 .
+
+:ManagementSupportHQ rdf:type owl:NamedIndividual , :Headquarters ;
+                     rdfs:label "경영지원본부"@ko ;
+                     :displayName "경영지원본부" ;
+                     :subUnitOf :PineTree ;
+                     :hasLeader :LeeJungSook ;
+                     :reportedHeadcount 1 ;
+                     :year 2026 .
+
+:StrategyHQ rdf:type owl:NamedIndividual , :Headquarters ;
+            rdfs:label "전략본부"@ko ;
+            :displayName "전략본부" ;
+            :subUnitOf :PineTree ;
+            :hasLeader :KimEunChul ;
+            :reportedHeadcount 1 ;
+            :year 2026 .
+
+:SalesHQ rdf:type owl:NamedIndividual , :Headquarters ;
+         rdfs:label "영업본부"@ko ;
+         :displayName "영업본부" ;
+         :subUnitOf :PineTree ;
+         :hasLeader :LeeJaeSang ;
+         :reportedHeadcount 1 ;
+         :year 2026 .
+
+:AX1HQ rdf:type owl:NamedIndividual , :Headquarters ;
+       rdfs:label "AX1본부"@ko ;
+       :displayName "AX1본부" ;
+       :subUnitOf :PineTree ;
+       :hasLeader :HanJungHoon ;
+       :reportedHeadcount 10 ;
+       :year 2026 .
+
+:AX2HQ rdf:type owl:NamedIndividual , :Headquarters ;
+       rdfs:label "AX2본부"@ko ;
+       :displayName "AX2본부" ;
+       :subUnitOf :PineTree ;
+       :hasLeader :LeeSooYong ;
+       :reportedHeadcount 9 ;
+       :year 2026 .
+
+:OntologyHQ rdf:type owl:NamedIndividual , :Headquarters ;
+            rdfs:label "온톨로지본부"@ko ;
+            :displayName "온톨로지본부" ;
+            :subUnitOf :PineTree ;
+            :hasLeader :ChaSangMin ;
+            :reportedHeadcount 9 ;
+            :year 2026 .
+
+:AICoEHQ rdf:type owl:NamedIndividual , :Center ;
+         rdfs:label "AI_CoE본부"@ko ;
+         :displayName "AI_CoE본부" ;
+         :subUnitOf :PineTree ;
+         :hasSubUnit :AICoE , :AILab ;
+         :hasLeader :EomGiYeon ;
+         :reportedHeadcount 9 ;
+         :year 2026 .
+
+:AICoE rdf:type owl:NamedIndividual , :Center ;
+       rdfs:label "AI_CoE"@ko ;
+       :displayName "AI_CoE" ;
+       :subUnitOf :AICoEHQ ;
+       :reportedHeadcount 5 ;
+       :year 2026 .
+
+:AILab rdf:type owl:NamedIndividual , :Lab ;
+       rdfs:label "AI_Lab"@ko ;
+       :displayName "AI_Lab" ;
+       :subUnitOf :AICoEHQ ;
+       :reportedHeadcount 3 ;
+       :year 2026 .
+
+
+###  Persons
+:ChoiHeeBok rdf:type owl:NamedIndividual , :Person ;
+            rdfs:label "최희복"@ko ;
+            :displayName "최희복" ;
+            :hasPosition :CEO .
+
+:LeeJungSook rdf:type owl:NamedIndividual , :Person ;
+             rdfs:label "이정숙"@ko ;
+             :displayName "이정숙" ;
+             :hasPosition :TeamLeader .
+
+:KimEunChul rdf:type owl:NamedIndividual , :Person ;
+            rdfs:label "김은철"@ko ;
+            :displayName "김은철" ;
+            :hasPosition :SeniorManagingDirector .
+
+:LeeJaeSang rdf:type owl:NamedIndividual , :Person ;
+            rdfs:label "이재상"@ko ;
+            :displayName "이재상" ;
+            :hasPosition :ManagingDirector .
+
+:HanJungHoon rdf:type owl:NamedIndividual , :Person ;
+             rdfs:label "한정훈"@ko ;
+             :displayName "한정훈" ;
+             :hasPosition :ManagingDirector .
+
+:LeeSooYong rdf:type owl:NamedIndividual , :Person ;
+            rdfs:label "이수용"@ko ;
+            :displayName "이수용" ;
+            :hasPosition :ManagingDirector .
+
+:ChaSangMin rdf:type owl:NamedIndividual , :Person ;
+            rdfs:label "차상민"@ko ;
+            :displayName "차상민" ;
+            :hasPosition :ManagingDirector .
+
+:EomGiYeon rdf:type owl:NamedIndividual , :Person ;
+           rdfs:label "엄기연"@ko ;
+           :displayName "엄기연" ;
+           :hasPosition :ManagingDirector .
+
+# AX1본부 구성원
+:JeongYeongJin rdf:type owl:NamedIndividual , :Person ;
+               rdfs:label "정영진"@ko ;
+               :displayName "정영진" ;
+               :memberOf :AX1HQ ;
+               :hasPosition :Member .
+
+:JangCheolYeong rdf:type owl:NamedIndividual , :Person ;
+                rdfs:label "장철영"@ko ;
+                :displayName "장철영" ;
+                :memberOf :AX1HQ ;
+                :hasPosition :Member .
+
+:JeongJiWon rdf:type owl:NamedIndividual , :Person ;
+             rdfs:label "정지원"@ko ;
+             :displayName "정지원" ;
+             :memberOf :AX1HQ ;
+             :hasPosition :Member .
+
+:KimSuJi rdf:type owl:NamedIndividual , :Person ;
+         rdfs:label "김수지"@ko ;
+         :displayName "김수지" ;
+         :memberOf :AX1HQ ;
+         :hasPosition :Member .
+
+:JeonSeongDae rdf:type owl:NamedIndividual , :Person ;
+              rdfs:label "전성대"@ko ;
+              :displayName "전성대" ;
+              :memberOf :AX1HQ ;
+              :hasPosition :Member .
+
+:GuSeongJu rdf:type owl:NamedIndividual , :Person ;
+           rdfs:label "구성주"@ko ;
+           :displayName "구성주" ;
+           :memberOf :AX1HQ ;
+           :hasPosition :Member .
+
+:SeoSangWoo rdf:type owl:NamedIndividual , :Person ;
+            rdfs:label "서상우"@ko ;
+            :displayName "서상우" ;
+            :memberOf :AX1HQ ;
+            :hasPosition :Member .
+
+:YoonLeeHyeon rdf:type owl:NamedIndividual , :Person ;
+              rdfs:label "윤이현"@ko ;
+              :displayName "윤이현" ;
+              :memberOf :AX1HQ ;
+              :hasPosition :Member .
+
+:JangHyeonSang rdf:type owl:NamedIndividual , :Person ;
+               rdfs:label "장현상"@ko ;
+               :displayName "장현상" ;
+               :memberOf :AX1HQ ;
+               :hasPosition :Member .
+
+# AX2본부 구성원
+:JoDongHyeok rdf:type owl:NamedIndividual , :Person ;
+             rdfs:label "조동혁"@ko ;
+             :displayName "조동혁" ;
+             :memberOf :AX2HQ ;
+             :hasPosition :Member .
+
+:OhYeongHo rdf:type owl:NamedIndividual , :Person ;
+           rdfs:label "오영호"@ko ;
+           :displayName "오영호" ;
+           :memberOf :AX2HQ ;
+           :hasPosition :Member .
+
+:YoonEunBi rdf:type owl:NamedIndividual , :Person ;
+           rdfs:label "윤은비"@ko ;
+           :displayName "윤은비" ;
+           :memberOf :AX2HQ ;
+           :hasPosition :Member .
+
+:LeeJuYeong rdf:type owl:NamedIndividual , :Person ;
+            rdfs:label "이주영"@ko ;
+            :displayName "이주영" ;
+            :memberOf :AX2HQ ;
+            :hasPosition :Member .
+
+:LeeSeungDong rdf:type owl:NamedIndividual , :Person ;
+              rdfs:label "이승동"@ko ;
+              :displayName "이승동" ;
+              :memberOf :AX2HQ ;
+              :hasPosition :Member .
+
+:EomDaeYeop rdf:type owl:NamedIndividual , :Person ;
+            rdfs:label "엄대엽"@ko ;
+            :displayName "엄대엽" ;
+            :memberOf :AX2HQ ;
+            :hasPosition :Member .
+
+:ShinGyeongJun rdf:type owl:NamedIndividual , :Person ;
+               rdfs:label "신경준"@ko ;
+               :displayName "신경준" ;
+               :memberOf :AX2HQ ;
+               :hasPosition :Member .
+
+:ParkIlGyu rdf:type owl:NamedIndividual , :Person ;
+           rdfs:label "박일규"@ko ;
+           :displayName "박일규" ;
+           :memberOf :AX2HQ ;
+           :hasPosition :Member .
+
+# 온톨로지본부 구성원
+:SongJeongHyeon rdf:type owl:NamedIndividual , :Person ;
+                rdfs:label "송정현"@ko ;
+                :displayName "송정현" ;
+                :memberOf :OntologyHQ ;
+                :hasPosition :Member .
+
+:SongUiSeok rdf:type owl:NamedIndividual , :Person ;
+             rdfs:label "송의석"@ko ;
+             :displayName "송의석" ;
+             :memberOf :OntologyHQ ;
+             :hasPosition :Member .
+
+:KimGyuHyeong rdf:type owl:NamedIndividual , :Person ;
+               rdfs:label "김규형"@ko ;
+               :displayName "김규형" ;
+               :memberOf :OntologyHQ ;
+               :hasPosition :Member .
+
+:HongWonGyeong rdf:type owl:NamedIndividual , :Person ;
+               rdfs:label "홍원경"@ko ;
+               :displayName "홍원경" ;
+               :memberOf :OntologyHQ ;
+               :hasPosition :Member .
+
+:KimHyeokJu rdf:type owl:NamedIndividual , :Person ;
+            rdfs:label "김혁주"@ko ;
+            :displayName "김혁주" ;
+            :memberOf :OntologyHQ ;
+            :hasPosition :Member .
+
+:ChoiYongWoo rdf:type owl:NamedIndividual , :Person ;
+             rdfs:label "최용우"@ko ;
+             :displayName "최용우" ;
+             :memberOf :OntologyHQ ;
+             :hasPosition :Member .
+
+:JeonYuBin rdf:type owl:NamedIndividual , :Person ;
+            rdfs:label "전유빈"@ko ;
+            :displayName "전유빈" ;
+            :memberOf :OntologyHQ ;
+            :hasPosition :Member .
+
+:YooDongGyun rdf:type owl:NamedIndividual , :Person ;
+             rdfs:label "유동균"@ko ;
+             :displayName "유동균" ;
+             :memberOf :OntologyHQ ;
+             :hasPosition :Member .
+
+# AI_CoE 구성원
+:LeeHanNa rdf:type owl:NamedIndividual , :Person ;
+          rdfs:label "이한나"@ko ;
+          :displayName "이한나" ;
+          :memberOf :AICoE ;
+          :hasPosition :Member .
+
+:JuYoHan rdf:type owl:NamedIndividual , :Person ;
+         rdfs:label "주요한"@ko ;
+         :displayName "주요한" ;
+         :memberOf :AICoE ;
+         :hasPosition :Member .
+
+:ChoInWoo rdf:type owl:NamedIndividual , :Person ;
+          rdfs:label "조인우"@ko ;
+          :displayName "조인우" ;
+          :memberOf :AICoE ;
+          :hasPosition :Member .
+
+:LeeSeungHyun rdf:type owl:NamedIndividual , :Person ;
+              rdfs:label "이승현"@ko ;
+              :displayName "이승현" ;
+              :memberOf :AICoE ;
+              :hasPosition :Member .
+
+:YooJiHyeon rdf:type owl:NamedIndividual , :Person ;
+            rdfs:label "유지현"@ko ;
+            :displayName "유지현" ;
+            :memberOf :AICoE ;
+            :hasPosition :Member .
+
+# AI_Lab 구성원
+:KimDoGeun rdf:type owl:NamedIndividual , :Person ;
+           rdfs:label "김도근"@ko ;
+           :displayName "김도근" ;
+           :memberOf :AILab ;
+           :hasPosition :Member .
+
+:HanJeongHo rdf:type owl:NamedIndividual , :Person ;
+            rdfs:label "한정호"@ko ;
+            :displayName "한정호" ;
+            :memberOf :AILab ;
+            :hasPosition :Member .
+
+:KwonSangWoo rdf:type owl:NamedIndividual , :Person ;
+             rdfs:label "권상우"@ko ;
+             :displayName "권상우" ;
+             :memberOf :AILab ;
+             :hasPosition :Member .

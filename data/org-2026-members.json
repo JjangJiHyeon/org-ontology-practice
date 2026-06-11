@@ -1,0 +1,75 @@
+{
+  "company": {
+    "id": "PineTree",
+    "displayName": "파인트리",
+    "year": 2026,
+    "reportedHeadcount": 41,
+    "leader": "ChoiHeeBok"
+  },
+  "positions": [
+    { "id": "CEO", "displayName": "대표" },
+    { "id": "SeniorManagingDirector", "displayName": "전무" },
+    { "id": "ManagingDirector", "displayName": "상무" },
+    { "id": "TeamLeader", "displayName": "팀장" },
+    { "id": "Member", "displayName": "구성원" }
+  ],
+  "organizationUnits": [
+    { "id": "ManagementSupportHQ", "type": "Headquarters", "displayName": "경영지원본부", "parent": "PineTree", "leader": "LeeJungSook", "reportedHeadcount": 1 },
+    { "id": "StrategyHQ", "type": "Headquarters", "displayName": "전략본부", "parent": "PineTree", "leader": "KimEunChul", "reportedHeadcount": 1 },
+    { "id": "SalesHQ", "type": "Headquarters", "displayName": "영업본부", "parent": "PineTree", "leader": "LeeJaeSang", "reportedHeadcount": 1 },
+    { "id": "AX1HQ", "type": "Headquarters", "displayName": "AX1본부", "parent": "PineTree", "leader": "HanJungHoon", "reportedHeadcount": 10 },
+    { "id": "AX2HQ", "type": "Headquarters", "displayName": "AX2본부", "parent": "PineTree", "leader": "LeeSooYong", "reportedHeadcount": 9 },
+    { "id": "OntologyHQ", "type": "Headquarters", "displayName": "온톨로지본부", "parent": "PineTree", "leader": "ChaSangMin", "reportedHeadcount": 9 },
+    { "id": "AICoEHQ", "type": "Center", "displayName": "AI_CoE본부", "parent": "PineTree", "leader": "EomGiYeon", "reportedHeadcount": 9 },
+    { "id": "AICoE", "type": "Center", "displayName": "AI_CoE", "parent": "AICoEHQ", "leader": null, "reportedHeadcount": 5 },
+    { "id": "AILab", "type": "Lab", "displayName": "AI_Lab", "parent": "AICoEHQ", "leader": null, "reportedHeadcount": 3 }
+  ],
+  "persons": [
+    { "id": "ChoiHeeBok", "displayName": "최희복", "position": "CEO", "belongsTo": "PineTree" },
+    { "id": "LeeJungSook", "displayName": "이정숙", "position": "TeamLeader", "belongsTo": "ManagementSupportHQ" },
+    { "id": "KimEunChul", "displayName": "김은철", "position": "SeniorManagingDirector", "belongsTo": "StrategyHQ" },
+    { "id": "LeeJaeSang", "displayName": "이재상", "position": "ManagingDirector", "belongsTo": "SalesHQ" },
+    { "id": "HanJungHoon", "displayName": "한정훈", "position": "ManagingDirector", "belongsTo": "AX1HQ" },
+    { "id": "LeeSooYong", "displayName": "이수용", "position": "ManagingDirector", "belongsTo": "AX2HQ" },
+    { "id": "ChaSangMin", "displayName": "차상민", "position": "ManagingDirector", "belongsTo": "OntologyHQ" },
+    { "id": "EomGiYeon", "displayName": "엄기연", "position": "ManagingDirector", "belongsTo": "AICoEHQ" },
+    
+    { "id": "JeongYeongJin", "displayName": "정영진", "position": "Member", "belongsTo": "AX1HQ" },
+    { "id": "JangCheolYeong", "displayName": "장철영", "position": "Member", "belongsTo": "AX1HQ" },
+    { "id": "JeongJiWon", "displayName": "정지원", "position": "Member", "belongsTo": "AX1HQ" },
+    { "id": "KimSuJi", "displayName": "김수지", "position": "Member", "belongsTo": "AX1HQ" },
+    { "id": "JeonSeongDae", "displayName": "전성대", "position": "Member", "belongsTo": "AX1HQ" },
+    { "id": "GuSeongJu", "displayName": "구성주", "position": "Member", "belongsTo": "AX1HQ" },
+    { "id": "SeoSangWoo", "displayName": "서상우", "position": "Member", "belongsTo": "AX1HQ" },
+    { "id": "YoonLeeHyeon", "displayName": "윤이현", "position": "Member", "belongsTo": "AX1HQ" },
+    { "id": "JangHyeonSang", "displayName": "장현상", "position": "Member", "belongsTo": "AX1HQ" },
+
+    { "id": "JoDongHyeok", "displayName": "조동혁", "position": "Member", "belongsTo": "AX2HQ" },
+    { "id": "OhYeongHo", "displayName": "오영호", "position": "Member", "belongsTo": "AX2HQ" },
+    { "id": "YoonEunBi", "displayName": "윤은비", "position": "Member", "belongsTo": "AX2HQ" },
+    { "id": "LeeJuYeong", "displayName": "이주영", "position": "Member", "belongsTo": "AX2HQ" },
+    { "id": "LeeSeungDong", "displayName": "이승동", "position": "Member", "belongsTo": "AX2HQ" },
+    { "id": "EomDaeYeop", "displayName": "엄대엽", "position": "Member", "belongsTo": "AX2HQ" },
+    { "id": "ShinGyeongJun", "displayName": "신경준", "position": "Member", "belongsTo": "AX2HQ" },
+    { "id": "ParkIlGyu", "displayName": "박일규", "position": "Member", "belongsTo": "AX2HQ" },
+
+    { "id": "SongJeongHyeon", "displayName": "송정현", "position": "Member", "belongsTo": "OntologyHQ" },
+    { "id": "SongUiSeok", "displayName": "송의석", "position": "Member", "belongsTo": "OntologyHQ" },
+    { "id": "KimGyuHyeong", "displayName": "김규형", "position": "Member", "belongsTo": "OntologyHQ" },
+    { "id": "HongWonGyeong", "displayName": "홍원경", "position": "Member", "belongsTo": "OntologyHQ" },
+    { "id": "KimHyeokJu", "displayName": "김혁주", "position": "Member", "belongsTo": "OntologyHQ" },
+    { "id": "ChoiYongWoo", "displayName": "최용우", "position": "Member", "belongsTo": "OntologyHQ" },
+    { "id": "JeonYuBin", "displayName": "전유빈", "position": "Member", "belongsTo": "OntologyHQ" },
+    { "id": "YooDongGyun", "displayName": "유동균", "position": "Member", "belongsTo": "OntologyHQ" },
+
+    { "id": "LeeHanNa", "displayName": "이한나", "position": "Member", "belongsTo": "AICoE" },
+    { "id": "JuYoHan", "displayName": "주요한", "position": "Member", "belongsTo": "AICoE" },
+    { "id": "ChoInWoo", "displayName": "조인우", "position": "Member", "belongsTo": "AICoE" },
+    { "id": "LeeSeungHyun", "displayName": "이승현", "position": "Member", "belongsTo": "AICoE" },
+    { "id": "YooJiHyeon", "displayName": "유지현", "position": "Member", "belongsTo": "AICoE" },
+
+    { "id": "KimDoGeun", "displayName": "김도근", "position": "Member", "belongsTo": "AILab" },
+    { "id": "HanJeongHo", "displayName": "한정호", "position": "Member", "belongsTo": "AILab" },
+    { "id": "KwonSangWoo", "displayName": "권상우", "position": "Member", "belongsTo": "AILab" }
+  ]
+}
